@@ -38,8 +38,12 @@ at the top of `script.js`.
 
 ## Custom domain: www.ilu40.com
 
-The `CNAME` file tells GitHub Pages to serve the site at `www.ilu40.com`.
-Once you've bought the domain, add these records at your registrar:
+The site currently runs at https://moyooni.github.io/40-Personal-site/.
+When you've bought `ilu40.com`:
+
+1. Add a file named `CNAME` at the root of the repo containing just `www.ilu40.com`.
+2. Replace `https://moyooni.github.io/40-Personal-site/` with `https://www.ilu40.com/` in the `<head>` of every page (canonical and link-preview URLs).
+3. Add these records at your registrar:
 
 | Type | Name / Host | Value |
 | --- | --- | --- |
