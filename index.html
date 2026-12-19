@@ -3,29 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moyo ONI | Creative Developer</title>
+        <title>Moyo ONI | Founder, Product Leader & Full-Stack Builder</title>
+    <meta name="description" content="Moyo ONI: Nigerian founder, product leader and full-stack builder helping build Nigeria's digital future.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Moyo ONI">
+    <meta property="og:title" content="Moyo ONI | Founder, Product Leader & Full-Stack Builder">
+    <meta property="og:description" content="Moyo ONI: Nigerian founder, product leader and full-stack builder helping build Nigeria's digital future.">
+    <link rel="canonical" href="https://www.ilu40.com/">
+    <meta property="og:url" content="https://www.ilu40.com/">
+    <meta property="og:image" content="https://www.ilu40.com/images/og-card.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@MoyoOniPro">
+    <meta name="twitter:title" content="Moyo ONI | Founder, Product Leader & Full-Stack Builder">
+    <meta name="twitter:description" content="Moyo ONI: Nigerian founder, product leader and full-stack builder helping build Nigeria's digital future.">
+    <meta name="twitter:image" content="https://www.ilu40.com/images/og-card.jpg">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                document.documentElement.setAttribute('data-theme', t);
+            } catch (e) {}
+        })();
+    </script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-
-    
 </head>
 <body>
     <!-- Header & Navigation -->
     <header>
         <div class="container header-container">
             <a href="index.html" class="logo">Moyo<span>ONI</span></a>
-            <button class="hamburger" id="hamburger">
-                <i class="fas fa-bars"></i>
-            </button>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#hero" class="active">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="writing.html">Blog</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+            <div class="header-actions">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="portfolio.html">Projects</a></li>
+                    <li><a href="achievements.html">Journey</a></li>
+                    <li><a href="writing.html">Writing</a></li>
+                    <li><a href="heritage.html">Heritage</a></li>
+                    <li><a href="work-with-me.html">Work with me</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode"><i class="fas fa-moon"></i></button>
+                <button class="hamburger" id="hamburger" aria-label="Open menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
         </div>
     </header>
 
@@ -34,14 +58,14 @@
         <div class="container hero-content">
             <div class="hero-text animate-on-scroll">
                 <h1>Hi, I'm <span>Moyo ONI</span></h1>
-                <p>Founder | Product Leader | Full‑Stack Builder | Helping to Building Nigeria's Digital Future</p>
+                <p>Founder | Product Leader | Full‑Stack Builder | Helping Build Nigeria's Digital Future</p>
                 <div class="hero-btns">
                     <a href="#portfolio" class="btn">View My Work</a>
                     <a href="#contact" class="btn btn-outline">Contact Me</a>
                 </div>
             </div>
             <div class="hero-image animate-on-scroll">
-                <img src="images/WhatsApp Image 2025-11-19 at 19.19.31 (3)_cropped.jpg" alt="Moyo ONI">
+                <img src="images/hero.jpg" alt="Moyo ONI">
             </div>
         </div>
     </section>
@@ -58,9 +82,10 @@
                     <img src="images/001.jpg" alt="Moyo ONI">
                 </div>
                 <div class="about-text">
-                    <h3>Visionary, Pragmatic, Culturally Atuned, Strategic & Relentless</h3>
+                    <h3>Visionary, Pragmatic, Culturally Attuned, Strategic & Relentless</h3>
                     <p>Moyo is a Nigerian entrepreneur and product leader whose journey spans hospitality, creative media, public service, and technology. From managing a bar in Ijebu as a child to filming Afrobeat concerts in London, working in probation services, and later advancing into business analysis and agile leadership, Moyo now codes his own website and develops the app powering his B2C e‑commerce platform for Nigeria.</p>
-                    <p>I believe that good design should be functional, accessible, and aesthetically pleasing. I'm constantly learning and adapting to new technologies to deliver the best possible solutions for my clients.</p>
+                    <p>Every sector taught me something I now use as a founder: operations from hospitality, storytelling from media, accountability from public service, and structured delivery from agile teams. I'm driven by one goal: building technology that works for Nigerians.</p>
+                    <a href="achievements.html" class="project-link">Read my full journey <i class="fas fa-arrow-right"></i></a>
                     
                     <div class="info-grid">
                         <div class="info-item">
@@ -104,13 +129,6 @@
                     </div>
                     <div class="skill-body">
                         <p>I consistently translate complex visions into structured, reproducible workflows, ensuring that processes are scalable, efficient, and adaptable across industries, which allows me to build platforms that grow sustainably.</p>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 100%"></div>
-                        </div>
-                        <div class="skill-level">
-                            <span>Expert</span>
-                            <span>100%</span>
-                        </div>
                     </div>
                 </div>
                 
@@ -121,13 +139,6 @@
                     </div>
                     <div class="skill-body">
                         <p>I have managed operations in hospitality, public service, and corporate environments, applying discipline and accountability to deliver consistent results, streamline processes, and maintain high standards under pressure.</p>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 100%"></div>
-                        </div>
-                        <div class="skill-level">
-                            <span>Expert</span>
-                            <span>100%</span>
-                        </div>
                     </div>
                 </div>
                 
@@ -138,13 +149,6 @@
                     </div>
                     <div class="skill-body">
                         <p>I adapt quickly to challenges, applying innovative solutions whether in media production or technology development, turning obstacles into opportunities and ensuring projects move forward with impact.</p>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 100%"></div>
-                        </div>
-                        <div class="skill-level">
-                            <span>Expert</span>
-                            <span>100%</span>
-                        </div>
                     </div>
                 </div>
                 
@@ -155,13 +159,6 @@
                     </div>
                     <div class="skill-body">
                         <p>I have successfully transitioned across hospitality, media, public service, corporate, and tech sectors, proving resilience and versatility, and bringing a unique blend of insights that strengthen my entrepreneurial approach.</p>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 100%"></div>
-                        </div>
-                        <div class="skill-level">
-                            <span>Expert</span>
-                            <span>100%</span>
-                        </div>
                     </div>
                 </div>
                 
@@ -172,13 +169,6 @@
                     </div>
                     <div class="skill-body">
                         <p>I lead teams with clarity and accountability, and as a founder I take full ownership of both vision and execution, ensuring that strategy and delivery are aligned to achieve measurable outcomes.</p>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 100%"></div>
-                        </div>
-                        <div class="skill-level">
-                            <span>Expert</span>
-                            <span>100%</span>
-                        </div>
                     </div>
                 </div>
                 
@@ -189,13 +179,6 @@
                     </div>
                     <div class="skill-body">
                         <p>I tailor messaging to diverse audiences — from artists to investors — ensuring credibility, clarity, and influence, and positioning my ventures with strong brand identity and market relevance.</p>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 100%"></div>
-                        </div>
-                        <div class="skill-level">
-                            <span>Expert</span>
-                            <span>100%</span>
-                        </div>
                     </div>
                 </div>
             </div>
@@ -206,72 +189,68 @@
     <section id="portfolio">
         <div class="container">
             <div class="section-title">
-                <h2>My Portfolio</h2>
-                <p>Check out some of my recent projects and creative work</p>
+                <h2>My Projects</h2>
+                <p>What I'm building, writing and planning</p>
             </div>
-            
+
             <div class="portfolio-filter">
                 <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="web">Web Development</button>
-                <button class="filter-btn" data-filter="design">UI/UX Design</button>
-                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                <button class="filter-btn" data-filter="build">Building</button>
+                <button class="filter-btn" data-filter="writing">Writing</button>
+                <button class="filter-btn" data-filter="planned">Planned</button>
             </div>
-            
+
             <div class="portfolio-grid">
-                <div class="portfolio-item animate-on-scroll" data-category="web">
-                    <img src="images/001_files/33734-matrix-wallpaper.png" alt="E-commerce Platform" class="portfolio-img">
+                <div class="portfolio-item animate-on-scroll" data-category="build">
+                    <div class="portfolio-thumb thumb-commerce"><i class="fas fa-shopping-bag"></i></div>
                     <div class="portfolio-overlay">
-                        <h3>Personal Blog</h3>
-                        <p>Notepad, Notion, OneNote</p>
-                        <a href="#" class="portfolio-link">Coming Soon <i class="fas fa-arrow-right"></i></a>
+                        <h3>E&#8209;commerce Platform</h3>
+                        <p>B2C for Nigeria &middot; React, Node.js, MongoDB &middot; 40% built</p>
+                        <a href="ecommerce.html" class="portfolio-link">Learn more <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
-                
-                <div class="portfolio-item animate-on-scroll" data-category="web">
-                    <img src="images/001_files/33734-matrix-wallpaper.png" alt="Personal Website" class="portfolio-img">
+                <div class="portfolio-item animate-on-scroll" data-category="build">
+                    <div class="portfolio-thumb thumb-web"><i class="fas fa-code"></i></div>
                     <div class="portfolio-overlay">
-                        <h3>Personal Website</h3>
-                        <p>HTML, CSS, JavaScript</p>
-                        <a href="#" class="portfolio-link">Coming Soon <i class="fas fa-arrow-right"></i></a>
+                        <h3>This Website</h3>
+                        <p>Hand&#8209;coded HTML, CSS and JavaScript</p>
+                        <a href="https://github.com/MoyoOni/40-Personal-site" class="portfolio-link">View the code <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
-                
-                <div class="portfolio-item animate-on-scroll" data-category="mobile">
-                    <img src="images/001_files/33734-matrix-wallpaper.png" alt="Event Planning App" class="portfolio-img">
+                <div class="portfolio-item animate-on-scroll" data-category="writing">
+                    <div class="portfolio-thumb thumb-manifesto"><i class="fas fa-scroll"></i></div>
+                    <div class="portfolio-overlay">
+                        <h3>The Ifá&#8209;Omolúàbí Manifesto</h3>
+                        <p>A call for Yoruba renewal</p>
+                        <a href="manifesto.html" class="portfolio-link">Read the manifesto <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-item animate-on-scroll" data-category="writing">
+                    <div class="portfolio-thumb thumb-writing"><i class="fas fa-feather-alt"></i></div>
+                    <div class="portfolio-overlay">
+                        <h3>Personal Writing</h3>
+                        <p>Letters and reflections, starting with "Tell Him!"</p>
+                        <a href="writing.html" class="portfolio-link">Read <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="portfolio-item animate-on-scroll" data-category="planned">
+                    <div class="portfolio-thumb thumb-events"><i class="fas fa-calendar-alt"></i></div>
                     <div class="portfolio-overlay">
                         <h3>Event Planning App</h3>
-                        <p>React Native, Firebase (Future Project)</p>
-                        <a href="#" class="portfolio-link">Coming Soon <i class="fas fa-arrow-right"></i></a>
+                        <p>React Native, Firebase &middot; Planned</p>
+                        <a href="portfolio.html" class="portfolio-link">Details <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
-                
-                <div class="portfolio-item animate-on-scroll" data-category="web">
-                    <img src="images/001_files/33734-matrix-wallpaper.png" alt="Travel Website" class="portfolio-img">
+                <div class="portfolio-item animate-on-scroll" data-category="planned">
+                    <div class="portfolio-thumb thumb-training"><i class="fas fa-graduation-cap"></i></div>
                     <div class="portfolio-overlay">
-                        <h3>E-commerce Platform</h3>
-                        <p>React, Node.js, MongoDB (40% Complete)</p>
-                        <a href="#" class="portfolio-link">Coming Soon <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item animate-on-scroll" data-category="design">
-                    <img src="images/001_files/33734-matrix-wallpaper.png" alt="E-Training Site/App" class="portfolio-img">
-                    <div class="portfolio-overlay">
-                        <h3>E-Training Site/App</h3>
-                        <p>Future Project</p>
-                        <a href="#" class="portfolio-link">Coming Soon <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-                
-                <div class="portfolio-item animate-on-scroll" data-category="design">
-                    <img src="images/001_files/33734-matrix-wallpaper.png" alt="Yoruba Manifesto" class="portfolio-img">
-                    <div class="portfolio-overlay">
-                        <h3>Yoruba Manifesto</h3>
-                        <p>The Imaginative Future of OmoOluwabi by Moyo ONI</p>
-                        <a href="manifesto.html" class="portfolio-link">Read Manifesto <i class="fas fa-arrow-right"></i></a>
+                        <h3>E&#8209;Training Site &amp; App</h3>
+                        <p>Planned</p>
+                        <a href="portfolio.html" class="portfolio-link">Details <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
             </div>
+            <p class="center-link"><a href="portfolio.html" class="btn">See all projects</a></p>
         </div>
     </section>
 
@@ -301,7 +280,7 @@
                         </div>
                         <div class="contact-text">
                             <h4>Email</h4>
-                            <p>moyooni@GMAIL.com</p>
+                            <p><a href="mailto:moyooni@gmail.com">moyooni@gmail.com</a></p>
                         </div>
                     </div>
                     <div class="contact-item">
@@ -310,7 +289,7 @@
                         </div>
                         <div class="contact-text">
                             <h4>Phone</h4>
-                            <p>+44 79883 80789</p>
+                            <p><a href="tel:+447988380789">+44 7988 380789</a></p>
                         </div>
                     </div>
                     <div class="contact-item">
@@ -322,122 +301,52 @@
                             <p>Monday - Friday: 9am - 6pm</p>
                         </div>
                     </div>
+                    <div class="hero-btns contact-btns">
+                        <a href="work-with-me.html" class="btn">Work with me</a>
+                        <a href="cv.html" class="btn btn-outline">View my CV</a>
+                    </div>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container newsletter-inner">
+            <div>
+                <h2>Get my letters</h2>
+                <p>New essays, manifesto updates and news on the e&#8209;commerce platform, straight to your inbox. No spam, ever.</p>
+            </div>
+            <form class="signup-form" data-form="newsletter">
+                <label class="sr-only" for="newsletter-email">Email address</label>
+                <input type="email" id="newsletter-email" name="email" placeholder="you@example.com" required>
+                <button type="submit" class="btn">Subscribe</button>
+                <p class="form-note" aria-live="polite"></p>
+            </form>
         </div>
     </section>
 
     <!-- Footer -->
     <footer>
         <div class="container">
-            <a href="#" class="logo">Moyo<span>ONI</span></a>
+            <a href="index.html" class="logo">Moyo<span>ONI</span></a>
+            <nav class="footer-links" aria-label="More pages">
+                <a href="ecommerce.html">E&#8209;commerce app</a>
+                <a href="artwork.html">Creative</a>
+                <a href="manifesto.html">Manifesto</a>
+                <a href="cv.html">CV</a>
+                <a href="work-with-me.html">Speaking &amp; media</a>
+            </nav>
             <div class="social-links">
-                <a href="https://github.com/MoyoOni"><i class="fab fa-github"></i></a>
-                <a href="https://uk.linkedin.com/in/moyooni"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://x.com/MoyoOniPro"><i class="fab fa-twitter"></i></a>
-                <a href="https://www.instagram.com/ifamoyo_/"><i class="fab fa-instagram"></i></a>
+                <a href="https://github.com/MoyoOni" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://uk.linkedin.com/in/moyooni" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://x.com/MoyoOniPro" aria-label="X (Twitter)"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/ifamoyo_/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
             </div>
-            <p class="copyright">© 2025 Moyo ONI. All rights reserved.</p>
+            <p class="copyright">&copy; <span class="year">2026</span> Moyo ONI. All rights reserved.</p>
         </div>
     </footer>
 
-    <script>
-        // Mobile Navigation Toggle
-        const hamburger = document.getElementById('hamburger');
-        const navLinks = document.getElementById('nav-links');
-        
-        hamburger.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            hamburger.innerHTML = navLinks.classList.contains('active') ? 
-                '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
-        });
-        
-        // Close mobile menu when clicking a link
-        document.querySelectorAll('.nav-links a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
-                hamburger.innerHTML = '<i class="fas fa-bars"></i>';
-            });
-        });
-        
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                
-                const targetId = this.getAttribute('href');
-                if(targetId === '#') return;
-                
-                const targetElement = document.querySelector(targetId);
-                if(targetElement) {
-                    window.scrollTo({
-                        top: targetElement.offsetTop - 80,
-                        behavior: 'smooth'
-                    });
-                }
-            });
-        });
-        
-        // Portfolio filtering
-        const filterBtns = document.querySelectorAll('.filter-btn');
-        const portfolioItems = document.querySelectorAll('.portfolio-item');
-        
-        filterBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                // Update active button
-                filterBtns.forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                
-                const filter = btn.getAttribute('data-filter');
-                
-                portfolioItems.forEach(item => {
-                    if(filter === 'all' || item.getAttribute('data-category') === filter) {
-                        item.style.display = 'block';
-                    } else {
-                        item.style.display = 'none';
-                    }
-                });
-            });
-        });
-        
-        // Scroll animation
-        const animateElements = document.querySelectorAll('.animate-on-scroll');
-        
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('appear');
-                }
-            });
-        }, {
-            threshold: 0.1
-        });
-        
-        animateElements.forEach(element => {
-            observer.observe(element);
-        });
-        
-        // Form submission
-        const contactForm = document.getElementById('contact-form');
-        if(contactForm) {
-            contactForm.addEventListener('submit', (e) => {
-                e.preventDefault();
-                alert('Thank you for your message! I will get back to you soon.');
-                contactForm.reset();
-            });
-        }
-        
-        // Header scroll effect
-        window.addEventListener('scroll', () => {
-            const header = document.querySelector('header');
-            if(window.scrollY > 100) {
-                header.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.1)';
-                header.style.background = 'rgba(255, 255, 255, 0.98)';
-            } else {
-                header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
-                header.style.background = 'rgba(255, 255, 255, 0.95)';
-            }
-        });
-    </script>
+    <script src="script.js"></script>
 </body>
 </html>
