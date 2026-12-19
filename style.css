@@ -1357,3 +1357,29 @@ footer .logo span { color: white; }
 [data-theme="dark"] .flyer-container p { color: #444; }
 [data-theme="dark"] .flyer-container .cta-section p { color: white; }
 .header-container { padding: 18px 20px; }
+
+/* Ventures */
+.ventures { padding-top: 40px; }
+.venture-subhead {
+    font-size: 1.4rem;
+    color: var(--dark);
+    margin: 50px 0 20px;
+}
+.labs-line {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    padding: 20px 25px;
+    border: 2px dashed var(--light-gray);
+    border-radius: var(--border-radius);
+}
+.labs-line p { margin: 0; color: var(--gray); }
+.labs-tag {
+    font-weight: 600;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+}
