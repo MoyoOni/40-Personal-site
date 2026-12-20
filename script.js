@@ -4,7 +4,7 @@
 
     // ---- Site settings -------------------------------------------------
     // Paste a form endpoint here (for example from Formspree, Buttondown or
-    // Mailchimp) to collect signups. Left empty, the forms open an email to Moyo.
+    // Mailchimp) to collect signups. Left empty, the forms open an email to Ilu Foti.
     const SITE = {
         email: 'moyooni@gmail.com',
         newsletterEndpoint: '',

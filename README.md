@@ -1,4 +1,4 @@
-# Moyo ONI: personal site
+# Ilu 40: personal site
 
 Hand-coded HTML, CSS and JavaScript. No build step: edit a file, push, and GitHub Pages publishes it.
 
